@@ -1,0 +1,7 @@
+========== STRUK SEWA ==========
+Nama   : dimas
+Kode   : PS4
+Barang : PlayStation4
+Durasi : 12 jam
+Sisa   : 2
+================================

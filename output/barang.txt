@@ -1,0 +1,5 @@
+PS1 PlayStation1 4 10
+PS2 PlayStation2 3 10
+PS3 PlayStation3 0 10
+PS4 PlayStation4 2 5
+STK StickPS 6 10
